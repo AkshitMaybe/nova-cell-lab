@@ -89,4 +89,7 @@ say() { echo "  \$1"; }
 if [ \$ok = 1 ]; then L=""; for i in 0 1 2 3; do L="\$L\${ALPH:\$(pick lock\$i 32):1}"; done; echo; echo "LOCKER CODE: LOCKER-\$S2-\$L"; echo "Type this code in the game."; else echo; echo "Not yet. Fix the lines with [ ] and run the check again."; fi
 CHK
 chmod +x nova/check.sh
-echo "Case files ready for seat $S2. Next type:  cat nova/README.txt"
+# a Desktop icon for the folder (cadets double-click it); the real folder stays in the home folder, so ~/nova paths still work
+if [ -d "$HOME/Desktop" ] && [ ! -e "$HOME/Desktop/nova" ]; then ln -s "$HOME/nova" "$HOME/Desktop/nova"; fi
+echo "Done. Your folder nova is on your Desktop (double-click it) and in your home folder."
+echo "Next type:  cat nova/README.txt"
