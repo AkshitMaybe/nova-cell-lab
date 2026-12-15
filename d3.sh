@@ -4,6 +4,7 @@
 if [ -z "$1" ]; then echo "Type your seat number after it, like:  bash d3.sh 07"; exit 1; fi
 case "$1" in *[!0-9]*) echo "Type only your seat number, like:  bash d3.sh 07"; exit 1;; esac
 SEAT=$((10#$1))
+if [ "$SEAT" -eq 0 ]; then SEAT=30; echo "Seat 0 = trainer. You get the files of seat 30, same as the game."; fi
 if [ "$SEAT" -lt 1 ] || [ "$SEAT" -gt 30 ]; then echo "Seat must be 1 to 30."; exit 1; fi
 S2=$(printf '%02d' "$SEAT")
 FILES=('diary.txt' 'salary.txt' 'notice.txt' 'menu.txt')
