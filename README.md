@@ -6,7 +6,7 @@ folder in your home folder (`nova` or `nova3`), puts an icon for it on your Desk
 ## Day 2 (in Kali)
 ```
 cd ~/Desktop
-wget https://raw.githubusercontent.com/akshitmaybe/nova-cell-lab/main/d2.sh
+wget -O d2.sh https://raw.githubusercontent.com/akshitmaybe/nova-cell-lab/main/d2.sh
 bash d2.sh 07        # your seat number
 cat nova/README.txt
 ```
@@ -14,7 +14,6 @@ cat nova/README.txt
 ## Day 3 (in Kali)
 ```
 cd ~/Desktop
-wget https://raw.githubusercontent.com/akshitmaybe/nova-cell-lab/main/d3.sh
+wget -O d3.sh https://raw.githubusercontent.com/akshitmaybe/nova-cell-lab/main/d3.sh
 bash d3.sh 07        # your seat number
-cat nova3/README.txt
 ```
